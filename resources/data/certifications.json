@@ -213,7 +213,8 @@
             { "src": "CCAO-F.png", "title": "Claude Certified Associate – Foundations" },
             { "src": "CCDV-F.png", "title": "Claude Certified Developer – Foundations" },
             { "src": "CCAR-F.png", "title": "Claude Certified Architect – Foundations" },
-            { "src": "CCAR-P.png", "title": "Claude Certified Architect – Professional" }
+            { "src": "CCAR-P.png", "title": "Claude Certified Architect – Professional" },
+            { "src": "CCDV-P.png", "title": "Claude Certified Developer – Professional" }
         ]
     },
     {
