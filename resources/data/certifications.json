@@ -1,528 +1,1823 @@
 [
-    {
-        "Name": "Salesforce", "Title": "Salesforce", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "201.png", "title": "Platform Administrator" },
-            { "src": "B2C.Solution.Architect.png", "title": "B2C Solution Architect" },
-            { "src": "Education.Cloud.Consultant.png", "title": "Education Cloud Consultant" },
-            { "src": "Mule-Con-201.png", "title": "MuleSoft Catalyst Consultant" },
-            { "src": "Business Analyst.png", "title": "Business Analyst" },
-            { "src": "Mule-Dev-202.png", "title": "MuleSoft Hyperautomation Developer" },
-            { "src": "Data.Cloud.Consultant.png", "title": "Data 360 Consultant" },
-            { "src": "Experience.Cloud.Consultant.png", "title": "Experience Cloud Consultant" },
-            { "src": "B2C.Commerce.Architect.png", "title": "B2C Commerce Architect" },
-            { "src": "Industries.CPQ.Developer.png", "title": "Industries CPQ Developer" },
-            { "src": "Omnistudio.Developer.png", "title": "Omnistudio Developer" },
-            { "src": "301.png", "title": "Platform Administrator II" },
-            { "src": "Service.Consultant.png", "title": "Agentforce Service Consultant" },
-            { "src": "Analytics-Admn-201.png", "title": "Tableau Server Administrator" },
-            { "src": "Field.Service.Lightning.Consultant.png", "title": "Agentforce Field Service and Operations Consultant" },
-            { "src": "Plat-Arch-205.png", "title": "Platform Sharing and Visibility Architect" },
-            { "src": "Heroku.Architect.png", "title": "Heroku Architect" },
-            { "src": "Sales-Admn-202.png", "title": "CPQ Administrator" },
-            { "src": "CRM.Analytics.Discovery.Consultant.png", "title": "CRM Analytics and Einstein Discovery Consultant" },
-            { "src": "MC-101.png", "title": "Marketing Cloud Engagement Foundations" },
-            { "src": "Comm-Dev-101.png", "title": "B2C Commerce Cloud Developer" },
-            { "src": "B2B.Solution.Architect.png", "title": "B2B Solution Architect" },
-            { "src": "Marketing.Cloud.Email.Specialist.png", "title": "Marketing Cloud Email Specialist" },
-            { "src": "Agentforce.Specialist.png", "title": "Agentforce Specialist" },
-            { "src": "Plat-Arch-204.png", "title": "Platform Integration Architect" },
-            { "src": "Analytics-Con-301.png", "title": "Tableau Consultant" },
-            { "src": "Analytics-DA-201.png", "title": "Tableau Data Analyst" },
-            { "src": "Plat-Arch-203.png", "title": "Platform Identity and Access Management Architect" },
-            { "src": "Plat-Arch-202.png", "title": "Platform Development Lifecycle and Deployment Architect" },
-            { "src": "JavaScript.Developer.png", "title": "JavaScript Developer" },
-            { "src": "Slack-Admn-201.png", "title": "Slack Administrator" },
-            { "src": "App.Builder.png", "title": "Platform App Builder" },
-            { "src": "MCE-Con-201.png", "title": "Marketing Cloud Engagement Consultant" },
-            { "src": "Plat-101.png", "title": "Platform Foundations" },
-            { "src": "Plat-UX-102.png", "title": "Platform Strategy Designer" },
-            { "src": "Mule-Arch-201.png", "title": "MuleSoft Platform Architect" },
-            { "src": "Plat-Arch-201.png", "title": "Platform Data Architect" },
-            { "src": "Rev-Con-201.png", "title": "Revenue Cloud Consultant" },
-            { "src": "Slack-Con-201.png", "title": "Slack Consultant" },
-            { "src": "NP-Con-101.png", "title": "Nonprofit Success Pack Consultant" },
-            { "src": "Programmer.I.png", "title": "Platform Developer" },
-            { "src": "Mule-Dev-201.png", "title": "MuleSoft Developer" },
-            { "src": "Mule-Arch-202.png", "title": "MuleSoft Platform Integration Architect" },
-            { "src": "MC-Con-201.png", "title": "Marketing Cloud Next Consultant"},
-            { "src": "MCE-Admn-201.png", "title": "Marketing Cloud Engagement Administrator" },
-            { "src": "Marketing.Cloud.Account.Engagement.Specialist.png", "title": "Marketing Cloud Account Engagement Specialist" },
-            { "src": "Marketing.Cloud.Account.Engagement.Consultant.png", "title": "Marketing Cloud Account Engagement Consultant" },
-            { "src": "NP-Con-102.png", "title": "Nonprofit Cloud Consultant (NPC)" },
-            { "src": "Mule-Dev-301.png", "title": "MuleSoft Developer II" },            
-            { "src": "Sales.Consultant.png", "title": "Sales Cloud Consultant" },
-            { "src": "Programmer.II.png", "title": "Platform Developer II" },
-            { "src": "Sales-101.png", "title": "Sales Foundations" },
-            { "src": "MCE-Dev-201.png", "title": "Marketing Cloud Engagement Developer" },
-            { "src": "Omnistudio.Consultant.png", "title": "Omnistudio Consultant" },
-            { "src": "Mule-101.png", "title": "MuleSoft Integration Foundations" },
-            { "src": "Analytics-Arch-201.png", "title": "Tableau Architect" },
-            { "src": "Application.Architect.png", "title": "Application Architect" },
-            { "src": "Analytics-101.png", "title": "Tableau Desktop Foundations" },
-            { "src": "Plat-UX-101.png", "title": "Platform User Experience Designer" },
-            { "src": "Slack-Dev-201.png", "title": "Slack Developer" },
-            { "src": "System.Architect.png", "title": "System Architect" },
-            { "src": "Mobile Solutions Architecture Designer.png", "title": "Mobile Solutions Architecture Designer" },
-            { "src": "Technical.Architect.png", "title": "Technical Architect" },
-            { "src": "Marketing.Cloud.Social.Specialist.png", "title": "Marketing Cloud Social Specialist" },
-            { "src": "Force.com.Developer.png", "title": "Force.com Developer" },
-            { "src": "Force.com.Advanced.Developer.png", "title": "Force.com Advanced Developer" },
-            { "src": "CPQ.Specialist.png", "title": "CPQ Specialist" },
-            { "src": "Marketing.Cloud.Administrator.png", "title": "Marketing Cloud Administrator" },
-            { "src": "Data.Architect.png", "title": "Data Architect" },
-            { "src": "Dev.Lifecycle.and.Deploy.Architect.png", "title": "Development Lifecycle and Deployment Architect" },
-            { "src": "ID.and.Access.Mgmt.Architect.png", "title": "Identity and Access Management Architect" },
-            { "src": "Sharing.and.Visibility.Architect.png", "title": "Sharing and Visibility Architect" },
-            { "src": "Integration.Architect.png", "title": "Integration Architect" },
-            { "src": "B2C.Commerce.Developer.png", "title": "B2C Commerce Developer" },
-            { "src": "Marketing.Cloud.Developer.png", "title": "Marketing Cloud Developer" },
-            { "src": "Sales-Representative.png", "title": "Sales Representative" },
-            { "src": "Associate.png", "title": "Associate" },
-            { "src": "AI.Associate.png", "title": "AI Associate" },
-            { "src": "Marketing.Associate.png", "title": "Marketing Associate" },
-            { "src": "Marketing.Cloud.Consultant.png", "title": "Marketing Cloud Consultant" },
-            { "src": "Pardot.Consultant.png", "title": "Pardot Consultant" },
-            { "src": "Pardot.Specialist.png", "title": "Pardot Specialist" },
-            { "src": "Nonprofit.Cloud.Consultant.png", "title": "Nonprofit Cloud Consultant" },
-            { "src": "Certified.Ux.Designer.png", "title": "User Experience (UX) Designer" },
-            { "src": "Strategy Designer.png", "title": "Strategy Designer" },
-            { "src": "PubSec-Con-201.png", "title": "Public Sector Solutions Consultant" },
-            { "src": "Als-Con-201.png", "title": "Agentforce Life Sciences Consultant" },
-            { "src": "Analytics-Con-202.png", "title": "Tableau Next Consultant" },
-            { "src": "AP-201.png", "title": "B2B Commerce for Administrators Accredited Professional" },
-            { "src": "AP-204.png", "title": "Consumer Goods Cloud Accredited Professional" },
-            { "src": "AP-212.png", "title": "Loyalty Management Accredited Professional" },
-            { "src": "AP-203.png", "title": "Communications Cloud Accredited Professional" },
-            { "src": "AP-213.png", "title": "Manufacturing Cloud Accredited Professional" },
-            { "src": "AP-216.png", "title": "Marketing Cloud Personalization Accredited Professional" },
-            { "src": "AP-215.png", "title": "Marketing Cloud Intelligence Accredited Professional" },
-            { "src": "AP-205.png", "title": "Consumer Goods Cloud: Trade Promotion Management Accredited Professional" },
-            { "src": "AP-214.png", "title": "Marketing Cloud Advanced Cross Channel Accredited Professional" },
-            { "src": "AP-226.png", "title": "Contact Center Accredited Professional" },
-            { "src": "AP-209.png", "title": "Advanced Field Service Accredited Professional" },
-            { "src": "AP-202.png", "title": "B2B Commerce for Developers Accredited Professional" },
-            { "src": "AP-225.png", "title": "Heroku Developer Accredited Professional" },
-            { "src": "AP-211.png", "title": "Health Cloud Accredited Professional" },
-            { "src": "AP-208.png", "title": "Financial Services Cloud Accredited Professional" },
-            { "src": "AP-207.png", "title": "Energy and Utilities Cloud Accredited Professional" },
-            { "src": "AP-218.png", "title": "Net Zero Cloud Accredited Professional" },
-            { "src": "AP-219.png", "title": "Order Management Administrator Accredited Professional" },
-            { "src": "AP-220.png", "title": "Order Management Developer Accredited Professional" },
-            { "src": "AP-217.png", "title": "Media Cloud Accredited Professional" },
-            { "src": "AP-222.png", "title": "Public Sector Solutions Accredited Professional" },
-            { "src": "AP-223.png", "title": "Revenue Cloud Consultant Accredited Professional" },
-            { "src": "AP-221.png", "title": "Process Automation Accredited Professional" },
-            {"src":"Commerce Cloud Einstein Accredited Professional.png","title":"Commerce Cloud Einstein Accredited Professional"},
-            {"src":"Digital Engagement Accredited Professional.png","title":"Digital Engagement Accredited Professional"},
-            {"src":"Einstein Discovery Accredited Professional.png","title":"Einstein Discovery Accredited Professional"},
-            {"src":"Einstein Next Best Action Accredited Professional.png","title":"Einstein Next Best Action Accredited Professional"},
-            {"src":"Einstein Prediction Builder Accredited Professional.png","title":"Einstein Prediction Builder Accredited Professional"},
-            {"src":"Headless API First Accredited Professional.png","title":"Headless | API First Accredited Professional"},
-            {"src":"Indirect Sales Accredited Professional.png","title":"Indirect Sales Accredited Professional"},
-            {"src":"Marketing Cloud Account Engagement Reporting & Analytics Accredited Professional.png","title":"Marketing Cloud Account Engagement Reporting & Analytics Accredited Professional"},
-            {"src":"Marketing Cloud Account Engagement Business Units Accredited Professional.png","title":"Marketing Cloud Account Engagement: Business Units Accredited Professional"},
-            {"src":"Sales Business Excellence Accredited Professional.png","title":"Sales Business Excellence Accredited Professional"},
-            {"src":"Sales Cloud Einstein Accredited Professional.png","title":"Sales Cloud Einstein Accredited Professional"},
-            {"src":"Salesforce CMS Accredited Professional.png","title":"Salesforce CMS Accredited Professional"},
-            {"src":"Salesforce Maps Accredited Professional.png","title":"Salesforce Maps Accredited Professional"},
-            {"src":"Salesforce Mobile Accredited Professional.png","title":"Salesforce Mobile Accredited Professional"},
-            {"src":"Service Business Excellence Accredited Professional.png","title":"Service Business Excellence Accredited Professional"},
-            {"src":"Service Cloud Einstein Accredited Professional.png","title":"Service Cloud Einstein Accredited Professional"},
-            {"src":"Service Cloud Voice Accredited Professional.png","title":"Service Cloud Voice Accredited Professional"},
-            {"src":"Security & Privacy Accredited Professional.png","title":"Security & Privacy Accredited Professional"},            
-            {"src":"Workforce Engagement Accredited Professional.png","title":"Workforce Engagement Accredited Professional"}
-        ]
-    },
-    {
-        "Name": "Trailblazer", "Title": "Trailblazer", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/tbzrRank/",
-        "Type": "all",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [            
-            { "src": "sf_mvp.png", "title": "MVP" },
-            { "src": "agentblazer-level-1.png", "title": "Agentblazer Lv1" },
-            { "src": "agentblazer-level-2.png", "title": "Agentblazer Lv2" },
-            { "src": "agentblazer-level-3.png", "title": "Agentblazer Lv3" },
-            
-            { "src": "scout.png", "title": "Scout" },
-            { "src": "hiker.png", "title": "Hiker" },
-            { "src": "explorer.png", "title": "Explorer" },
-            { "src": "adventurer.png", "title": "Adventurer" },
-            { "src": "mountaineer.png", "title": "Mountaineer" },
-            { "src": "expeditioner.png", "title": "Expeditioner" },
-            { "src": "ranger.png", "title": "Ranger" },
-            { "src": "double-star-ranger.png", "title": "Double Star Ranger" },
-            { "src": "triple-star-ranger.png", "title": "Triple Star Ranger" },
-            { "src": "four-star-ranger.png", "title": "Four Star Ranger" },
-            { "src": "five-star-ranger.png", "title": "Five Star Ranger" },
-            { "src": "all-star-ranger.png", "title": "All Star Ranger" }
-        ]
-    },
-    {
-        "Name": "Salesforce Accredited", "Title": "Salesforce Accredited", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/Accredited/",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "Advanced Cross Channel.png", "title": "Advanced Cross Channel" },
-            { "src": "Advanced Field Service.png", "title": "Advanced Field Service" },
-            { "src": "B2B Commerce on Lightning Experience Administrator.png", "title": "B2B Commerce on Lightning Experience Administrator" },
-            { "src": "B2B Commerce on Lightning Experience Developer.png", "title": "B2B Commerce on Lightning Experience Developer" },
-            { "src": "Commerce Cloud Einstein.png", "title": "Commerce Cloud Einstein" },
-            { "src": "Consumer Goods Cloud.png", "title": "Consumer Goods Cloud" },
-            { "src": "Consumer Goods Cloud Trade Promotion Management.png", "title": "Consumer Goods Cloud: Trade Promotion Management" },
-            { "src": "Communications-Cloud.png", "title": "Communications Cloud" },
-            { "src": "data-cloud.png", "title": "Data Cloud" },
-            { "src": "Datorama.png", "title": "Datorama" },
-            { "src": "Digital Engagement.png", "title": "Digital Engagement" },
-            { "src": "Einstein Discovery.png", "title": "Einstein Discovery" },
-            { "src": "Einstein Next Best Action.png", "title": "Einstein Next Best Action" },
-            { "src": "Einstein Prediction Builder.png", "title": "Einstein Prediction Builder" },
-            { "src": "Financial Services Cloud.png", "title": "Financial Services Cloud" },
-            { "src": "Headless API First.png", "title": "Headless API First" },
-            { "src": "Health Cloud.png", "title": "Health Cloud" },
-            { "src": "Heroku Developer.png", "title": "Heroku Developer" },
-            { "src": "Interaction Studio.png", "title": "Interaction Studio" },
-            { "src": "Loyalty.Management.png", "title": "Loyalty Management" },
-            { "src": "Manufacturing Cloud.png", "title": "Manufacturing Cloud" },
-            { "src": "Net Zero Cloud.png", "title": "Net Zero Cloud" },
-            { "src": "Order Management Administrator.png", "title": "Order Management Administrator" },
-            { "src": "Order Management Developer.png", "title": "Order Management Developer" },
-            { "src": "Pardot Business Units.png", "title": "Pardot Business Units" },
-            { "src": "Pardot Reporting and Analytics.png", "title": "Pardot Reporting and Analytics" },
-            { "src": "Process Automation.png", "title": "Process Automation" },
-            { "src": "Public Sector Solutions Accredited Professional.png", "title": "Public Sector Solutions Accredited Professional" },
-            { "src": "Revenue Cloud Consultant.png", "title": "Revenue Cloud Consultant" },
-            { "src": "Sales Cloud Einstein.png", "title": "Sales Cloud Einstein" },
-            { "src": "Salesforce CDP Accredited Professional.png", "title": "Salesforce CDP Accredited Professional" },
-            { "src": "Salesforce CMS.png", "title": "Salesforce CMS" },
-            { "src": "Salesforce Maps.png", "title": "Salesforce Maps" },
-            { "src": "Salesforce Mobile Professional.png", "title": "Salesforce Mobile Professional" },
-            { "src": "Security & Privacy Accredited Professional.png", "title": "Security & Privacy Accredited Professional" },
-            { "src": "Service Cloud Voice.png", "title": "Service Cloud Voice" },
-            { "src": "B2B Commerce Developer.png", "title": "B2B Commerce Developer" },
-            { "src": "B2B Commerce Administrator.png", "title": "B2B Commerce Administrator" },
-            { "src": "Accredited.Sales.Professional.png", "title": "Sales Professional" },
-            { "src": "Energy.Utilities.Cloud.Accredited.Professional.png", "title": "Energy and Utilities Cloud Accredited Professional" }
-        ]
-    },
-    {
-        "Name": "Claude", "Title": "Claude",
-        "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/claude/",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "CCAO-F.png", "title": "Claude Certified Associate – Foundations" },
-            { "src": "CCDV-F.png", "title": "Claude Certified Developer – Foundations" },
-            { "src": "CCAR-F.png", "title": "Claude Certified Architect – Foundations" },
-            { "src": "CCAR-P.png", "title": "Claude Certified Architect – Professional" },
-            { "src": "CCDV-P.png", "title": "Claude Certified Developer – Professional" }
-        ]
-    },
-    {
-        "Name": "Superbadge", "Title": "Superbadge", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/sb/",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            {"title":"User Experience Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-experience-sbu/923740afc25850c35ffbd44a85079d53_badge.png"},
-            {"title":"CRM Analytics and Einstein Discovery Insights Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_analytics_insights_specialist/7a0b9e88c80dcefcf127b7c1d7b70b64_badge.png"},
-            {"title":"Advanced Billing Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_advanced_billing_specialist/bae1ce22c6f376ff95d127250445d6d1_badge.png"},
-            {"title":"Lightning Implementation Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_lightning_specialist/376bacc0ed80519fcc49d55f69e7766d_badge.png"},
-            {"title":"Sales Accounts Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_accounts_sbu/835ff642a6bb834035c4d858e4f036a2_badge.png"},
-            {"title":"Billing Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_billing_specialist/1a3ffa36073dd9121fcaa063fb8d8c33_badge.png"},
-            {"title":"Sales Products and Quotes Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_prod_sbu/a75563fb29e21352f4f469163715c743_badge.png"},
-            {"title":"Sales Path and Interactions Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_path_int_sbu/4b20479d81937ea0380e3e4427b6992c_badge.png"},
-            {"title":"Sales Opportunities Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_opps_sbu/60a3c64cf157c4055e50505097b2ed86_badge.png"},
-            {"title":"Secure Application Lifecycle Management Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_secure_application_lifecycle_management_sbu/ee048ad4daa2d17584e4b9a5479e55d9_badge.png"},
-            {"title":"Case Handling Fundamentals Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-case-handling-fundamentals-sbu/f1bbbed4aa6e660855d939947da8a434_badge.png"},
-            {"title":"Salesforce Security Advocate Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_salesforce_security_advocate_sbu/3ecbce946ee40d353e732d7af3a7db28_badge.png"},
-            {"title":"Business Administration Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_business_specialist/c7717008150574ed92fa7f5ea8d9d213_badge.png"},
-            {"title":"Data Standardization Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_standardization_sbu/894fb0ca9c2114feb2821ef10a0197f3_badge.png"},
-            {"title":"Case Lifecycle Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-case-lifecycle-sbu/b53d3ab506bef5e9db9c2bdce2ba4401_badge.png"},
-            {"title":"Sales Cloud and Console Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_console__sbu/37c433159fb1441fa8ca2bc515482b5b_badge.png"},
-            {"title":"Financial Services Cloud Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-fsc-specialist/3633b64a5dea71ab1815baf6d5ad5d53_badge.png"},
-            {"title":"Channel Routing Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-channel-routing-sbu/8aec51f1c4eccf5f95b716a3a96d1d23_badge.png"},
-            {"title":"Service Cloud Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-service-cloud-admin-specialist/8bc48ae493f3f928e11aba3d8a200c93_badge.png"},
-            {"title":"External Services Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-external-services-sbu/c4173ce53bedc9771d80ee15d6efac9f_badge.png"},
-            {"title":"Lightning Experience Reports & Dashboards Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-lex-rd/e4f8cec0ddd1f90075424aa2c8b41d68_badge.png"},
-            {"title":"Health Cloud Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-health-cloud-specialist/22038779f71d4e762fc23b7a918ed9a2_badge.png"},
-            {"title":"Flow Error Handling  Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_error_handling_sbu/ff21f5bd056081954604219d8ed985f5_badge.png"},
-            {"title":"Agentforce for Service Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-agentforce-service-sbu/8b15afebd3bc004b830549d6becc8e46_badge.png"},
-            {"title":"Flow Interactions Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_interactions_sbu/020a8bd7157346730c69c18edd03011d_badge.png"},
-            {"title":"Advanced Apex Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_aap/dcfd3a2d114b5954ea59f2b2cd061121_badge.png"},
-            {"title":"Flow Debugging Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_debugging_sbu/b82cb3c0fed361b9cc3898fb221045fa_badge.png"},
-            {"title":"Formulas Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_formulas_sbu/d8b1a48dd87c3e43e309002c095b2319_badge.png"},
-            {"title":"Billing Specialist Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_billing_superset/abe70942932020ff8c0fdb46c48987d4_badge.png"},
-            {"title":"Security Advocacy Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_security_advocacy_specialist/84dc957af6860de8ce244ee22fa0f795_badge.png"},
-            {"title":"User Access Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_user_access_specialist/764f343f3d7f5329923ce1e6ba5ee9b2_badge.png"},
-            {"title":"Security Specialist Superbadge ","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_security_specialist/ab999b4cb57204de17f8fb0472ec65da_badge.png"},
-            {"title":"Screenless Flow Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screenless_flow_specialist/c0e13fac823bdb9feeb7a222ad1c7040_badge.png"},
-            {"title":"Admin Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_admin_superset/5304e3a71e4f3f6150cc794b2febc9b8_badge.png"},
-            {"title":"Security Operations Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-security-operations-superset/368dd1dc46ede781f6b4f284fffad05a_badge.png"},
-            {"title":"App Builder Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_appbuilder_superset/50bfe946c870742c75dcd4204d80774d_badge.png"},
-            {"title":"Lightning Analyst Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_lighting_analyst_superset/d14501df1d8e2d218c5a257627bf8443_badge.png"},
-            {"title":"Developer Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_developer_superset/513dd652e042afb679675ee70bc694e2_badge.png"},
-            {"title":"User Authentication Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-authentication/7766551ea8c3ebc1642e07ef7557b559_badge.png"},
-            {"title":"Security Governance Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_security_governance_specialist/85b4dcd7093df9427081f46fe3c10832_badge.png"},
-            {"title":"Data Integration Specialist Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-data-integration-superset/c71df6e96e91e56c9be3a9c75fcf1c84_badge.png"},
-            {"title":"Selling Specialist  Super Set","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_selling_specialist_superset/b60133122335d9bc7caab1eb193fd5d1_badge.png"},
-            {"title":"Data Model Optimization Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-data-model-optimization-specialist/f3e5ea06e219ebf64c7a76ba0b62af37_badge.png"},
-            {"title":"Flow Elements and Resources Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_elements_specialist/ff154ba1999d5cc42389466723fcf15e_badge.png"},
-            {"title":"Outbound Integration Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-outbound-integration-specialist/afacf39e80aed02fc3fc40a6ea96349a_badge.png"},
-            {"title":"Sales Customer Relationship Management Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_crm_specialist/6cf13c7fd78c42cb5ef9bbd293b1e3d6_badge.png"},
-            {"title":"Sales Opportunities Management Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_opps_mgt_specialist/bb3975069ed770cb268097af039f2003_badge.png"},
-            {"title":"Flow Management Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_mgt_specialist/3bb0c897f2d983faaa92756617c8df35_badge.png"},
-            {"title":"Flow Data Collections Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_collections_specialist/f8b996fa89a6075a49405831c4d58638_badge.png"},
-            {"title":"Screen Flow Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screen_flow_specialist/4db533d414f4552b39e57c03eb072663_badge.png"},
-            {"title":"Data Security Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_security_specialist/dbce306b6f92648a68879c291821fe69_badge.png"},
-            {"title":"Salesforce Inbound Integration Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-inbound-integration-specialist/fb12efdbec25d854a17916dcd1fcc657_badge.png"},
-            {"title":"Approval Process Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_ap_specialist/0a100d22c51699a5f2c5f484aec94437_badge.png"},
-            {"title":"Case Management Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-case-management-specialist/6f06734854b33d4eca578bf9f1f165c2_badge.png"},
-            {"title":"Data Quality Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_quality_specialist/10180faaa3a488d37ec0ee5f68d6342d_badge.png"},
-            {"title":"Process Automation Specialist Superbadge","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_process_automation_specialist/1a4f98bfa22508c396048433496def55_badge.png"},
-            {"title":"Prompt Builder Templates Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_prompt_builder_templates_sbu/32581be298e7d845c165a8831e821afc_badge.png"},
-            {"title":"Approval Process Management Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_ap_management_sbu/ea60717089dafd755b0ee249ff7664e0_badge.png"},
-            {"title":"Data Validation Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_validation_sbu/0c50801afe9c836625df4405c229b526_badge.png"},
-            {"title":"Authentication Governance Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_governing_authentication_sbu/c098eb671a4d4b9c8a568f9ef70e500a_badge.png"},
-            {"title":"Approval Process Troubleshooting  Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_ap_troubleshooting_sbu/fe9a613452fcbfa3f6216517ba955842_badge.png"},
-            {"title":"Data Protection Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_protection_sbu/fa32f85590ba8b78ccc9b7653c29dcc4_badge.png"},
-            {"title":"Access Governance Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_governing_access_sbu/476d05ca5f8e4373526963bf410cc2e0_badge.png"},
-            {"title":"Data Categorization and Access Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_categorization_sbu/a52e9b6f547df98587768364de2083d9_badge.png"},
-            {"title":"Flow Data Collections Optimization Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_collections_optimization_sbu/554ba2a5f2da8276d937307870c9145a_badge.png"},
-            {"title":"Flow Collections and Loops Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_collections_loops_sbu/3afd9341ef014ad090e13d1e9c470837_badge.png"},
-            {"title":"User Access Fundamentals Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_object_access_sbu/0a45484a33c924c1eb1898c662711095_badge.png"},
-            {"title":"Extended User Access and Restriction Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_record_field_access_sbu/8f34634f5670878b0d5202b567a56254_badge.png"},
-            {"title":"Record-Triggered Flow Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_record_triggered_flows_sbu/3a82d839acd6d2ddc08ac9420bc3d340_badge.png"},
-            {"title":"Security and Performance Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-security-performance-sbu/a55c9be6f65c98a062b0137f9d506391_badge.png"},
-            {"title":"Screen Flow Distribution Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screen_distribution_sbu/22d6654c9dbd5715344a4466a2a2b116_badge.png"},
-            {"title":"User Access Troubleshooting Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_user_access_troubleshooting_sbu/ed30526efa8c255e0dacbabb1d9f1332_badge.png"},
-            {"title":"Screen Flow Fundamentals Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screen_flows_sbu/06e80d331cf1d25d596094afa738f712_badge.png"},
-            {"title":"Multi-Factor Authentication and Single Sign-On Settings Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-mfa-sso-settings/c5eb75d494691d2e8707cebef9a70ed5_badge.png"},
-            {"title":"Object Relationships Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-object-relationships-sbu/21ab49e84127030e1436cf8c0ef8629c_badge.png"},
-            {"title":"Scheduled Flow and Subflow Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_scheduled_and_subflows_sbu/7ea7e2b796a337b0ba2583d2f2adfd44_badge.png"},
-            {"title":"User Authentication Settings Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-authentication-settings/da69b7644d137bd8cf5239499bd80d26_badge.png"},
-            {"title":"User Authentication Troubleshooting Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-authentication-troubleshooting/676ffc028b808f5bb4770c59f7f32817_badge.png"},
-            {"title":"Apex Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_apex/2d3426c48dc056fd5c083ecb5cb66a56_badge.png"},
-            {"title":"Flow Fundamentals Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_basics_sbu/f85d88740c4ba2c2bf88cbbfd2e7e3e8_badge.png"},
-            {"title":"Lightning Web Components Specialist","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_lwc_specialist/0b422a78e019b08aa699dc76b48cc7e8_badge.png"},
-            {"title":"Flow Administration  Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_administration_sbu/f431bdfa4a597ad43269fe4f2e61dad1_badge.png"},
-            {"title":"Flow Optimization  Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_optimization_sbu/2e33ad8ae666c7065e786b116fbec7e7_badge.png"},
-            {"title":"Platform API Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-standard-api-sbu/e4cf2771609b591ceae304d74c71eb9b_badge.png"},
-            {"title":"Data Stream Fundamentals Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-data-stream-fundamentals-sbu/5cfe65afcba56a4ff85a39f59e659807_badge.png"},
-            {"title":"Platform Events Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-events-sbu/8abf06d3f9e2dde56929c511005ff26e_badge.png"},
-            {"title":"Apex Web Services Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-custom-api-sbu/4ffd7ac67434f88baf72b3a7f2ca0d31_badge.png"},
-            {"title":"Apex Callouts Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-apex-callouts-sbu/1a248bbf76619ece720795646fe6a0af_badge.png"},
-            {"title":"Named Credentials Superbadge Unit","src":"https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_named_credentials_sbu/36085e766d05f1290a7b4ba091bb8fa5_badge.png"}
-            ]
-    },
-    {
-        "Name": "AWS", "Title": "AWS", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/aws/",
-        "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "Cloud.Practitioner.png", "title": "AWS Certified Cloud Practitioner" },
-            { "src": "Solutions.Architect.Associate.png", "title": "AWS Certified Solutions Architect - Associate" },
-            { "src": "Developer.Associate.png", "title": "AWS Certified Developer - Associate" },
-            { "src": "Sysops.Administrator.Associate.png", "title": "AWS Certified Sysops Administrator - Associate" },
-            { "src": "Solutions.Architect.Professional.png", "title": "AWS Certified Solutions Architect - Profressional" },
-            { "src": "DevOps.png", "title": "AWS Certified Dev Ops Engineer - Profressional" },
-            { "src": "Advanced.Networking.Specialty.png", "title": "AWS Certified Advanced Networking Specialty - Speciality" },
-            { "src": "data.analytics.specialty.png", "title": "AWS Certified Data Analytics - Speciality" },
-            { "src": "Security.Specialty.png", "title": "AWS Certified Security - Speciality" },
-            { "src": "Machine.Learning.Specialty.png", "title": "AWS Certified Machine Learning - Speciality" },
-            { "src": "database.specialty.png", "title": "AWS Certified Database - Speciality" }
-        ]
-    },
-    {
-        "Name": "Copado", "Title": "Copado", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/copado/",
-        "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "DevOps Architect Cert Badge.png", "title": "DevOps Architect" },
-            { "src": "Fundamentals I Source Format Pipeline.png", "title": "Fundamentals I Source Format Pipeline" },
-            { "src": "FII MP.png", "title": "Fundamentals II Source Format Pipeline" },
-            { "src": "Fundamentals I Metadata Pipeline.png", "title": "Fundamentals I Metadata Pipeline" },
-            { "src": "FII SFP.png", "title": "Fundamentals II Metadata Pipeline" },
-            { "src": "c1.png", "title": "Consultant" },
-            { "src": "CRT-Certified-Badge.png", "title": "Robotic Testing" },
-            { "src": "Essentials+01.png", "title": "Essentials+" },
-            { "src": "Extension Builder.png", "title": "Extension Builder" },
-            { "src": "CRT Maintenance.png", "title": "Robotic Testing Maintenance" },
-            { "src": "copado-maintenance.png", "title": "Maintenance" },
-            { "src": "Copado.AI.png", "title": "Copado AI" },
-            { "src": "Copado.Certified.Data.360.png", "title": "Copado Certified Data 360" },
-            { "src": "Copado.Certified.Agentia.Advanced.png", "title": "Copado Certified Agentia Advanced" }
-        ]
-    },
-    {
-        "Name": "Jira", "Title": "Jira", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/Jira/",
-        "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "Confluence Space Administration.png", "title": "Confluence Space Administration" },
-            { "src": "Managing Jira Projects for Data Center.png", "title": "Managing Jira Projects for Data Center" },
-            { "src": "Managing Jira Projects for Cloud.png", "title": "Managing Jira Projects for Cloud" },
-            { "src": "Jira Service Project Manager.png", "title": "Jira Service Project Manager" },
-            { "src": "Jira Administrator for Data Center.png", "title": "Jira Administrator for Data Center" },
-            { "src": "Expert.png", "title": "Expert" }
-        ]
-    },
-    {
-        "Name": "Tableau", "Title": "Tableau", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/tableau/",
-        "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [                
-            { "src": "Tableau Desktop Specialist.png", "title": "Tableau Certified Desktop Specialist" },
-            { "src": "Tableau Certified Data Analyst.png", "title": "Tableau Certified Data Analyst" },
-            { "src": "Tableau Server Certified Associate.png", "title": "Tableau Server Certified Associate" },
-            { "src": "Tableau Certified Consultant.png", "title": "Tableau Certified Consultant" },
-            { "src": "Tableau Certified Architect.png", "title": "Tableau Certified Architect" }
-        ]
-    },
-    {
-        "Name": "Slack", "Title": "Slack", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/slack/",
-        "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "s0.png", "title": "Slack Certified Admin" },
-            { "src": "s1.png", "title": "Slack Certified Developer" },
-            { "src": "s2.png", "title": "Slack Certified Consultant" },
-            { "src": "App Governance.png", "title": "App Governance" },
-            { "src": "Block Kit.png", "title": "Block Kit" },
-            { "src": "Bolt.png", "title": "Bolt" },
-            { "src": "Channel Management.png", "title": "Channel Management" },
-            { "src": "Data Protection.png", "title": "Data Protection" },
-            { "src": "Digital HQ.png", "title": "Digital HQ" },
-            { "src": "Etiquette & Productivity.png", "title": "Etiquette & Productivity" },
-            { "src": "Identity & Access Management.png", "title": "Identity & Access Management" },
-            { "src": "Project Management.png", "title": "Project Management" },
-            { "src": "Roles & Permissions Management.png", "title": "Roles & Permissions Management" },
-            { "src": "Slack Analytics.png", "title": "Slack Analytics" },
-            { "src": "Slack Basics.png", "title": "Slack Basics" },
-            { "src": "Slack Connect.png", "title": "Slack Connect" },
-            { "src": "Slack Platform.png", "title": "Slack Platform" },
-            { "src": "Workflow Builder.png", "title": "Workflow Builder" }
-        ]
-    },
-    {
-        "Name": "Google Cloud", "Title": "Google Cloud", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/gc/",
-        "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "hybrid.multi.cloud.png", "title": "Google Hybrid Multi Cloud" },
-            { "src": "cloud.digital.leader.png", "title": "Google Digital Leader" },
-            { "src": "cloud.eng.png", "title": "Google Cloud Engineer" },
-            { "src": "data.eng.png", "title": "Google Data Engineer" },
-            { "src": "cloud.architect.png", "title": "Google Cloud Architect" },
-            { "src": "cloud.dev.png", "title": "Google Cloud Developer" },
-            { "src": "cloud.netword.eng.png", "title": "Google Cloud Network Engineer" },
-            { "src": "security.engineer.png", "title": "Google Cloud Security Engineer" },
-            { "src": "collaboration.eng.png", "title": "Google Cloud Collaboration Engineer" },
-            { "src": "cloud.devops.eng.png", "title": "Google Cloud DevOps Engineer" },
-            { "src": "machine.learning.eng.png", "title": "Google Cloud Machine Learning Engineer" }
-        ]
-    },
-    {
-        "Name": "Azure", "Title": "Azure", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/azure/",
-        "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "mcsd-badge.png", "title": "Azure MCSD" },
-            { "src": "microsoft-certified-associate-badge.png", "title": "Azure Associate Certified " },
-            { "src": "microsoft-certified-expert-badge.png", "title": "Azure Expert Certified " },
-            { "src": "microsoft-certified-fundamentals-badge.png", "title": "Azure Fundamentals Certified" },
-            { "src": "microsoft-certified-specialty-badge.png", "title": "Azure Speciality Certified" }
-        ]
-    },
-    {
-        "Name": "nCino", "Title": "nCino", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/ncino/",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "201 Commercial Banking Functional.png", "title": "201 Commercial Banking Functional" },
-            { "src": "301 Commercial Banking Configuration.png", "title": "301 Commercial Banking Configuration" },
-            { "src": "nCino Business Value.png", "title": "nCino Business Value" },
-            { "src": "201 Retail Banking Functional.png", "title": "201 Retail Banking Functional" },
-            { "src": "201 Customer Engagement Functional.png", "title": "201 Customer Engagement Functional" },
-            { "src": "201 Treasury Management Functional.png", "title": "201 Treasury Management Functional" },
-            { "src": "301 Retail Banking Configuration.png", "title": "301 Retail Banking Configuration" },
-            { "src": "301 Customer Engagement Configuration.png", "title": "301 Customer Engagement Configuration" },
-            { "src": "nCino Community Champion.png", "title": "nCino Community Champion" }
-        ]
-    },
-    {
-        "Name": "Scrum Alliance", "Title": "Scrum Alliance", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/scrumalliance/",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "SA_badge_cal_e.png", "title": "Agile Leadership Essentials" },
-            { "src": "SA_badge_cal_t.webp", "title": "Agile Leadership for Teams" },
-            { "src": "SA_badge_cal_o.png", "title": "Agile Leadership for Organizations" },
-            { "src": "SA_badge_cal_II.png", "title": "Agile Leadership II" },
-
-            { "src": "SA_badge_csm.webp", "title": "ScrumMaster" },
-            { "src": "SA_badge_a_csm.webp", "title": "Advanced Certified ScrumMaster" },
-            { "src": "SA_badge_csp_sm.webp", "title": "Scrum Professional" },
-
-            { "src": "SA_badge_cspo.webp", "title": "Scrum Product Owner" },
-            { "src": "SA_badge_a_cspo.png", "title": "Advanced Certified Scrum Product Owner" },
-            { "src": "SA_badge_csp_po.webp", "title": "Scrum Professional Product Owner" },
-            
-            { "src": "SA_badge_csd.webp", "title": "Scrum Developer" },
-            { "src": "SA_badge_a_csd.webp", "title": "Advanced Certified Scrum Developer" },
-            { "src": "SA_badge_csp_d.webp", "title": "Scrum Professional for Developers" },
-
-            { "src": "SA_badge_ctc.webp", "title": "Certified Team Coach" },
-            { "src": "SA_badge_cec.webp", "title": "Certified Enterprise Coach" },
-            { "src": "SA_badge_cst.png", "title": "Certified Scrum Trainer" },
-
-            { "src": "SA_badge_acs_cf.webp", "title": "Agile Coaching Skills - Certified Facilitator" }
-        ]
-    },
-    {
-        "Name": "Others", "Title": "Others", "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/other/",
-        "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
-        "certs": [
-            { "src": "sfLogo.png", "title": "Salesforce Logo" },
-            { "src": "formassembly-certified-badge.png", "title": "Form Assembly" },
-
-            { "src": "Gearset.Sandbox.Seeding.Compliance.png", "title": "Gearset Sandbox Seeding and Compliance" },
-            { "src": "Gearset.Automation.png", "title": "Gearset Automation" },
-            { "src": "Gearset.CPQ.png", "title": "Gearset for CPQ" },
-            { "src": "Gearset.for.Backup.png", "title": "Gearset for Backup" },
-            { "src": "Gearset.Fundamentals.png", "title": "Gearset Fundamentals" },
-            
-            { "src": "UiPath Academic Alliance Visionary Educator.png", "title": "UiPath Academic Alliance Visionary Educator" },
-            { "src": "UiPath Certified Professional Advanced RPA Developer (UiARD).png", "title": "UiPath Certified Professional Advanced RPA Developer (UiARD)" },
-            { "src": "UiPath Certified Professional Associate RPA Developer (UiRPA).png", "title": "UiPath Certified Professional Associate RPA Developer (UiRPA)" },
-            { "src": "UiPath Community Most Valuable Professional (MVP).png", "title": "UiPath Community Most Valuable Professional (MVP)" },
-            { "src": "UiPath Digital Credential Program.png", "title": "UiPath Digital Credential Program" },
-            { "src": "pmp-badge.png", "title": "Project Management Professional" },
-            { "src": "capm-badge.png", "title": "Certified Associate in Project Management" },
-            { "src": "pmi-pba-badge.png", "title": "PMI Professional in Business Analysis" },
-            { "src": "pgmp-badge.png", "title": "Program Management Professional" },
-            { "src": "pfmp-badge.png", "title": "Portfolio Management Professional" },
-            { "src": "pmi-rmp-badge.png", "title": "PMI Risk Management Professional" },
-            { "src": "pmi-sp-badge.png", "title": "PMI Scheduling Professional" },
-            { "src": "project_management_ready_badge.png", "title": "PMI Project Management Ready" },
-            { "src": "PMI-CP-Badge.png", "title": "Construction Professional in Built Environment Projects" },
-
-            { "src": "Professional Scrum Master I.png", "title": "Professional Scrum Master I" },
-            { "src": "Professional Scrum Master II.png", "title": "Professional Scrum Master II" },
-            { "src": "Professional Scrum Master III.png", "title": "Professional Scrum Master III" },
-            { "src": "Professional Scrum Product Owner I.png", "title": "Professional Scrum Product Owner I" },
-            { "src": "Professional Scrum Product Owner II.png", "title": "Professional Scrum Product Owner II" },
-            { "src": "Professional Scrum Product Owner III.png", "title": "Professional Scrum Product Owner III" },
-            { "src": "Professional Scrum Developer.png", "title": "Professional Scrum Developer" },
-            { "src": "Professional Agile Leadership.png", "title": "Professional Agile Leadership" },
-            { "src": "Professional Agile Leadership - Evidence-Based Management.png", "title": "Professional Agile Leadership - Evidence-Based Management" },
-            { "src": "Scaled Professional Scrum.png", "title": "Scaled Professional Scrum" },
-            { "src": "Professional Scrum Facilitation Skills.png", "title": "Professional Scrum Facilitation Skills" },
-            { "src": "Professional Scrum with Kanban.png", "title": "Professional Scrum with Kanban" },
-            { "src": "Professional Scrum with User Experience.png", "title": "Professional Scrum with User Experience" },
-
-            { "src": "SAFe Agilist Certification.png", "title": "SAFe Agilist" },
-            { "src": "SAFe Practice Consultant Certification.png", "title": "SAFe Practice Consultant" },
-            { "src": "SAFe Practice Consultant Trainer Certification.png", "title": "SAFe Practice Consultant Trainer" },
-            { "src": "SAFe Practitioner Certification.png", "title": "SAFe Practitioner" },
-            { "src": "SAFe Release Train Engineer Certification.png", "title": "SAFe Release Train Engineer" },
-            { "src": "SAFe Scrum Master Certification.png", "title": "SAFe Scrum Master" },
-            { "src": "SAFe Advanced Scrum Master Certification.png", "title": "SAFe Advanced Scrum Master" },
-            { "src": "SAFe DevOps Practitioner Certification.png", "title": "SAFe DevOps Practitioner" },
-            { "src": "Agile Product Manager Certification.png", "title": "Agile Product Manager" },
-            { "src": "Lean Portfolio Manager Certification.png", "title": "Lean Portfolio Manager" },
-            { "src": "Product Owner Product Manager Certification.png", "title": "Product Owner / Product Manager" },
-            { "src": "SAFe Architect Certification.png", "title": "SAFe Architect" },
-            { "src": "Agile Software Engineer Certification.png", "title": "Agile Software Engineer" },
-            { "src": "SAFe Government Practitioner Certification.png", "title": "SAFe Government Practitioner" }
-        ]
-    }
+  {
+    "Name": "Salesforce",
+    "Title": "Salesforce",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "201.png",
+        "title": "Platform Administrator"
+      },
+      {
+        "src": "B2C.Solution.Architect.png",
+        "title": "B2C Solution Architect"
+      },
+      {
+        "src": "Education.Cloud.Consultant.png",
+        "title": "Education Cloud Consultant"
+      },
+      {
+        "src": "Mule-Con-201.png",
+        "title": "MuleSoft Catalyst Consultant"
+      },
+      {
+        "src": "Business Analyst.png",
+        "title": "Business Analyst"
+      },
+      {
+        "src": "Mule-Dev-202.png",
+        "title": "MuleSoft Hyperautomation Developer"
+      },
+      {
+        "src": "Data.Cloud.Consultant.png",
+        "title": "Data 360 Consultant"
+      },
+      {
+        "src": "Experience.Cloud.Consultant.png",
+        "title": "Experience Cloud Consultant"
+      },
+      {
+        "src": "B2C.Commerce.Architect.png",
+        "title": "B2C Commerce Architect"
+      },
+      {
+        "src": "Industries.CPQ.Developer.png",
+        "title": "Industries CPQ Developer"
+      },
+      {
+        "src": "Omnistudio.Developer.png",
+        "title": "Omnistudio Developer"
+      },
+      {
+        "src": "301.png",
+        "title": "Platform Administrator II"
+      },
+      {
+        "src": "Service.Consultant.png",
+        "title": "Agentforce Service Consultant"
+      },
+      {
+        "src": "Analytics-Admn-201.png",
+        "title": "Tableau Server Administrator"
+      },
+      {
+        "src": "Field.Service.Lightning.Consultant.png",
+        "title": "Agentforce Field Service and Operations Consultant"
+      },
+      {
+        "src": "Plat-Arch-205.png",
+        "title": "Platform Sharing and Visibility Architect"
+      },
+      {
+        "src": "Heroku.Architect.png",
+        "title": "Heroku Architect"
+      },
+      {
+        "src": "Sales-Admn-202.png",
+        "title": "CPQ Administrator"
+      },
+      {
+        "src": "CRM.Analytics.Discovery.Consultant.png",
+        "title": "CRM Analytics and Einstein Discovery Consultant"
+      },
+      {
+        "src": "MC-101.png",
+        "title": "Marketing Cloud Engagement Foundations"
+      },
+      {
+        "src": "Comm-Dev-101.png",
+        "title": "B2C Commerce Cloud Developer"
+      },
+      {
+        "src": "B2B.Solution.Architect.png",
+        "title": "B2B Solution Architect"
+      },
+      {
+        "src": "Marketing.Cloud.Email.Specialist.png",
+        "title": "Marketing Cloud Email Specialist"
+      },
+      {
+        "src": "Agentforce.Specialist.png",
+        "title": "Agentforce Specialist"
+      },
+      {
+        "src": "Plat-Arch-204.png",
+        "title": "Platform Integration Architect"
+      },
+      {
+        "src": "Analytics-Con-301.png",
+        "title": "Tableau Consultant"
+      },
+      {
+        "src": "Analytics-DA-201.png",
+        "title": "Tableau Data Analyst"
+      },
+      {
+        "src": "Plat-Arch-203.png",
+        "title": "Platform Identity and Access Management Architect"
+      },
+      {
+        "src": "Plat-Arch-202.png",
+        "title": "Platform Development Lifecycle and Deployment Architect"
+      },
+      {
+        "src": "JavaScript.Developer.png",
+        "title": "JavaScript Developer"
+      },
+      {
+        "src": "Slack-Admn-201.png",
+        "title": "Slack Administrator"
+      },
+      {
+        "src": "App.Builder.png",
+        "title": "Platform App Builder"
+      },
+      {
+        "src": "MCE-Con-201.png",
+        "title": "Marketing Cloud Engagement Consultant"
+      },
+      {
+        "src": "Plat-101.png",
+        "title": "Platform Foundations"
+      },
+      {
+        "src": "Plat-UX-102.png",
+        "title": "Platform Strategy Designer"
+      },
+      {
+        "src": "Mule-Arch-201.png",
+        "title": "MuleSoft Platform Architect"
+      },
+      {
+        "src": "Plat-Arch-201.png",
+        "title": "Platform Data Architect"
+      },
+      {
+        "src": "Rev-Con-201.png",
+        "title": "Revenue Cloud Consultant"
+      },
+      {
+        "src": "Slack-Con-201.png",
+        "title": "Slack Consultant"
+      },
+      {
+        "src": "NP-Con-101.png",
+        "title": "Nonprofit Success Pack Consultant"
+      },
+      {
+        "src": "Programmer.I.png",
+        "title": "Platform Developer"
+      },
+      {
+        "src": "Mule-Dev-201.png",
+        "title": "MuleSoft Developer"
+      },
+      {
+        "src": "Mule-Arch-202.png",
+        "title": "MuleSoft Platform Integration Architect"
+      },
+      {
+        "src": "MC-Con-201.png",
+        "title": "Marketing Cloud Next Consultant"
+      },
+      {
+        "src": "MCE-Admn-201.png",
+        "title": "Marketing Cloud Engagement Administrator"
+      },
+      {
+        "src": "Marketing.Cloud.Account.Engagement.Specialist.png",
+        "title": "Marketing Cloud Account Engagement Specialist"
+      },
+      {
+        "src": "Marketing.Cloud.Account.Engagement.Consultant.png",
+        "title": "Marketing Cloud Account Engagement Consultant"
+      },
+      {
+        "src": "NP-Con-102.png",
+        "title": "Nonprofit Cloud Consultant (NPC)"
+      },
+      {
+        "src": "Mule-Dev-301.png",
+        "title": "MuleSoft Developer II"
+      },
+      {
+        "src": "Sales.Consultant.png",
+        "title": "Sales Cloud Consultant"
+      },
+      {
+        "src": "Programmer.II.png",
+        "title": "Platform Developer II"
+      },
+      {
+        "src": "Sales-101.png",
+        "title": "Sales Foundations"
+      },
+      {
+        "src": "MCE-Dev-201.png",
+        "title": "Marketing Cloud Engagement Developer"
+      },
+      {
+        "src": "Omnistudio.Consultant.png",
+        "title": "Omnistudio Consultant"
+      },
+      {
+        "src": "Mule-101.png",
+        "title": "MuleSoft Integration Foundations"
+      },
+      {
+        "src": "Analytics-Arch-201.png",
+        "title": "Tableau Architect"
+      },
+      {
+        "src": "Application.Architect.png",
+        "title": "Application Architect"
+      },
+      {
+        "src": "Analytics-101.png",
+        "title": "Tableau Desktop Foundations"
+      },
+      {
+        "src": "Plat-UX-101.png",
+        "title": "Platform User Experience Designer"
+      },
+      {
+        "src": "Slack-Dev-201.png",
+        "title": "Slack Developer"
+      },
+      {
+        "src": "System.Architect.png",
+        "title": "System Architect"
+      },
+      {
+        "src": "Mobile Solutions Architecture Designer.png",
+        "title": "Mobile Solutions Architecture Designer"
+      },
+      {
+        "src": "Technical.Architect.png",
+        "title": "Technical Architect"
+      },
+      {
+        "src": "Marketing.Cloud.Social.Specialist.png",
+        "title": "Marketing Cloud Social Specialist"
+      },
+      {
+        "src": "Force.com.Developer.png",
+        "title": "Force.com Developer"
+      },
+      {
+        "src": "Force.com.Advanced.Developer.png",
+        "title": "Force.com Advanced Developer"
+      },
+      {
+        "src": "CPQ.Specialist.png",
+        "title": "CPQ Specialist"
+      },
+      {
+        "src": "Marketing.Cloud.Administrator.png",
+        "title": "Marketing Cloud Administrator"
+      },
+      {
+        "src": "Data.Architect.png",
+        "title": "Data Architect"
+      },
+      {
+        "src": "Dev.Lifecycle.and.Deploy.Architect.png",
+        "title": "Development Lifecycle and Deployment Architect"
+      },
+      {
+        "src": "ID.and.Access.Mgmt.Architect.png",
+        "title": "Identity and Access Management Architect"
+      },
+      {
+        "src": "Sharing.and.Visibility.Architect.png",
+        "title": "Sharing and Visibility Architect"
+      },
+      {
+        "src": "Integration.Architect.png",
+        "title": "Integration Architect"
+      },
+      {
+        "src": "B2C.Commerce.Developer.png",
+        "title": "B2C Commerce Developer"
+      },
+      {
+        "src": "Marketing.Cloud.Developer.png",
+        "title": "Marketing Cloud Developer"
+      },
+      {
+        "src": "Sales-Representative.png",
+        "title": "Sales Representative"
+      },
+      {
+        "src": "Associate.png",
+        "title": "Associate"
+      },
+      {
+        "src": "AI.Associate.png",
+        "title": "AI Associate"
+      },
+      {
+        "src": "AIforce.Foundations.png",
+        "title": "AIforce Foundations"
+      },
+      {
+        "src": "Marketing.Associate.png",
+        "title": "Marketing Associate"
+      },
+      {
+        "src": "Marketing.Cloud.Consultant.png",
+        "title": "Marketing Cloud Consultant"
+      },
+      {
+        "src": "Pardot.Consultant.png",
+        "title": "Pardot Consultant"
+      },
+      {
+        "src": "Pardot.Specialist.png",
+        "title": "Pardot Specialist"
+      },
+      {
+        "src": "Nonprofit.Cloud.Consultant.png",
+        "title": "Nonprofit Cloud Consultant"
+      },
+      {
+        "src": "Certified.Ux.Designer.png",
+        "title": "User Experience (UX) Designer"
+      },
+      {
+        "src": "Strategy Designer.png",
+        "title": "Strategy Designer"
+      },
+      {
+        "src": "PubSec-Con-201.png",
+        "title": "Public Sector Solutions Consultant"
+      },
+      {
+        "src": "Als-Con-201.png",
+        "title": "Agentforce Life Sciences Consultant"
+      },
+      {
+        "src": "Analytics-Con-202.png",
+        "title": "Tableau Next Consultant"
+      },
+      {
+        "src": "AP-201.png",
+        "title": "B2B Commerce for Administrators Accredited Professional"
+      },
+      {
+        "src": "AP-204.png",
+        "title": "Consumer Goods Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-212.png",
+        "title": "Loyalty Management Accredited Professional"
+      },
+      {
+        "src": "AP-203.png",
+        "title": "Communications Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-213.png",
+        "title": "Manufacturing Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-216.png",
+        "title": "Marketing Cloud Personalization Accredited Professional"
+      },
+      {
+        "src": "AP-215.png",
+        "title": "Marketing Cloud Intelligence Accredited Professional"
+      },
+      {
+        "src": "AP-205.png",
+        "title": "Consumer Goods Cloud: Trade Promotion Management Accredited Professional"
+      },
+      {
+        "src": "AP-214.png",
+        "title": "Marketing Cloud Advanced Cross Channel Accredited Professional"
+      },
+      {
+        "src": "AP-226.png",
+        "title": "Contact Center Accredited Professional"
+      },
+      {
+        "src": "AP-209.png",
+        "title": "Advanced Field Service Accredited Professional"
+      },
+      {
+        "src": "AP-202.png",
+        "title": "B2B Commerce for Developers Accredited Professional"
+      },
+      {
+        "src": "AP-225.png",
+        "title": "Heroku Developer Accredited Professional"
+      },
+      {
+        "src": "AP-211.png",
+        "title": "Health Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-208.png",
+        "title": "Financial Services Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-207.png",
+        "title": "Energy and Utilities Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-218.png",
+        "title": "Net Zero Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-219.png",
+        "title": "Order Management Administrator Accredited Professional"
+      },
+      {
+        "src": "AP-220.png",
+        "title": "Order Management Developer Accredited Professional"
+      },
+      {
+        "src": "AP-217.png",
+        "title": "Media Cloud Accredited Professional"
+      },
+      {
+        "src": "AP-222.png",
+        "title": "Public Sector Solutions Accredited Professional"
+      },
+      {
+        "src": "AP-223.png",
+        "title": "Revenue Cloud Consultant Accredited Professional"
+      },
+      {
+        "src": "AP-221.png",
+        "title": "Process Automation Accredited Professional"
+      },
+      {
+        "src": "Commerce Cloud Einstein Accredited Professional.png",
+        "title": "Commerce Cloud Einstein Accredited Professional"
+      },
+      {
+        "src": "Digital Engagement Accredited Professional.png",
+        "title": "Digital Engagement Accredited Professional"
+      },
+      {
+        "src": "Einstein Discovery Accredited Professional.png",
+        "title": "Einstein Discovery Accredited Professional"
+      },
+      {
+        "src": "Einstein Next Best Action Accredited Professional.png",
+        "title": "Einstein Next Best Action Accredited Professional"
+      },
+      {
+        "src": "Einstein Prediction Builder Accredited Professional.png",
+        "title": "Einstein Prediction Builder Accredited Professional"
+      },
+      {
+        "src": "Headless API First Accredited Professional.png",
+        "title": "Headless | API First Accredited Professional"
+      },
+      {
+        "src": "Indirect Sales Accredited Professional.png",
+        "title": "Indirect Sales Accredited Professional"
+      },
+      {
+        "src": "Marketing Cloud Account Engagement Reporting & Analytics Accredited Professional.png",
+        "title": "Marketing Cloud Account Engagement Reporting & Analytics Accredited Professional"
+      },
+      {
+        "src": "Marketing Cloud Account Engagement Business Units Accredited Professional.png",
+        "title": "Marketing Cloud Account Engagement: Business Units Accredited Professional"
+      },
+      {
+        "src": "Sales Business Excellence Accredited Professional.png",
+        "title": "Sales Business Excellence Accredited Professional"
+      },
+      {
+        "src": "Sales Cloud Einstein Accredited Professional.png",
+        "title": "Sales Cloud Einstein Accredited Professional"
+      },
+      {
+        "src": "Salesforce CMS Accredited Professional.png",
+        "title": "Salesforce CMS Accredited Professional"
+      },
+      {
+        "src": "Salesforce Maps Accredited Professional.png",
+        "title": "Salesforce Maps Accredited Professional"
+      },
+      {
+        "src": "Salesforce Mobile Accredited Professional.png",
+        "title": "Salesforce Mobile Accredited Professional"
+      },
+      {
+        "src": "Service Business Excellence Accredited Professional.png",
+        "title": "Service Business Excellence Accredited Professional"
+      },
+      {
+        "src": "Service Cloud Einstein Accredited Professional.png",
+        "title": "Service Cloud Einstein Accredited Professional"
+      },
+      {
+        "src": "Service Cloud Voice Accredited Professional.png",
+        "title": "Service Cloud Voice Accredited Professional"
+      },
+      {
+        "src": "Security & Privacy Accredited Professional.png",
+        "title": "Security & Privacy Accredited Professional"
+      },
+      {
+        "src": "Workforce Engagement Accredited Professional.png",
+        "title": "Workforce Engagement Accredited Professional"
+      }
+    ]
+  },
+  {
+    "Name": "Trailblazer",
+    "Title": "Trailblazer",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/tbzrRank/",
+    "Type": "all",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "sf_mvp.png",
+        "title": "MVP"
+      },
+      {
+        "src": "agentblazer-level-1.png",
+        "title": "Agentblazer Lv1"
+      },
+      {
+        "src": "agentblazer-level-2.png",
+        "title": "Agentblazer Lv2"
+      },
+      {
+        "src": "agentblazer-level-3.png",
+        "title": "Agentblazer Lv3"
+      },
+      {
+        "src": "scout.png",
+        "title": "Scout"
+      },
+      {
+        "src": "hiker.png",
+        "title": "Hiker"
+      },
+      {
+        "src": "explorer.png",
+        "title": "Explorer"
+      },
+      {
+        "src": "adventurer.png",
+        "title": "Adventurer"
+      },
+      {
+        "src": "mountaineer.png",
+        "title": "Mountaineer"
+      },
+      {
+        "src": "expeditioner.png",
+        "title": "Expeditioner"
+      },
+      {
+        "src": "ranger.png",
+        "title": "Ranger"
+      },
+      {
+        "src": "double-star-ranger.png",
+        "title": "Double Star Ranger"
+      },
+      {
+        "src": "triple-star-ranger.png",
+        "title": "Triple Star Ranger"
+      },
+      {
+        "src": "four-star-ranger.png",
+        "title": "Four Star Ranger"
+      },
+      {
+        "src": "five-star-ranger.png",
+        "title": "Five Star Ranger"
+      },
+      {
+        "src": "all-star-ranger.png",
+        "title": "All Star Ranger"
+      }
+    ]
+  },
+  {
+    "Name": "Salesforce Accredited",
+    "Title": "Salesforce Accredited",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/Accredited/",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "Advanced Cross Channel.png",
+        "title": "Advanced Cross Channel"
+      },
+      {
+        "src": "Advanced Field Service.png",
+        "title": "Advanced Field Service"
+      },
+      {
+        "src": "B2B Commerce on Lightning Experience Administrator.png",
+        "title": "B2B Commerce on Lightning Experience Administrator"
+      },
+      {
+        "src": "B2B Commerce on Lightning Experience Developer.png",
+        "title": "B2B Commerce on Lightning Experience Developer"
+      },
+      {
+        "src": "Commerce Cloud Einstein.png",
+        "title": "Commerce Cloud Einstein"
+      },
+      {
+        "src": "Consumer Goods Cloud.png",
+        "title": "Consumer Goods Cloud"
+      },
+      {
+        "src": "Consumer Goods Cloud Trade Promotion Management.png",
+        "title": "Consumer Goods Cloud: Trade Promotion Management"
+      },
+      {
+        "src": "Communications-Cloud.png",
+        "title": "Communications Cloud"
+      },
+      {
+        "src": "data-cloud.png",
+        "title": "Data Cloud"
+      },
+      {
+        "src": "Datorama.png",
+        "title": "Datorama"
+      },
+      {
+        "src": "Digital Engagement.png",
+        "title": "Digital Engagement"
+      },
+      {
+        "src": "Einstein Discovery.png",
+        "title": "Einstein Discovery"
+      },
+      {
+        "src": "Einstein Next Best Action.png",
+        "title": "Einstein Next Best Action"
+      },
+      {
+        "src": "Einstein Prediction Builder.png",
+        "title": "Einstein Prediction Builder"
+      },
+      {
+        "src": "Financial Services Cloud.png",
+        "title": "Financial Services Cloud"
+      },
+      {
+        "src": "Headless API First.png",
+        "title": "Headless API First"
+      },
+      {
+        "src": "Health Cloud.png",
+        "title": "Health Cloud"
+      },
+      {
+        "src": "Heroku Developer.png",
+        "title": "Heroku Developer"
+      },
+      {
+        "src": "Interaction Studio.png",
+        "title": "Interaction Studio"
+      },
+      {
+        "src": "Loyalty.Management.png",
+        "title": "Loyalty Management"
+      },
+      {
+        "src": "Manufacturing Cloud.png",
+        "title": "Manufacturing Cloud"
+      },
+      {
+        "src": "Net Zero Cloud.png",
+        "title": "Net Zero Cloud"
+      },
+      {
+        "src": "Order Management Administrator.png",
+        "title": "Order Management Administrator"
+      },
+      {
+        "src": "Order Management Developer.png",
+        "title": "Order Management Developer"
+      },
+      {
+        "src": "Pardot Business Units.png",
+        "title": "Pardot Business Units"
+      },
+      {
+        "src": "Pardot Reporting and Analytics.png",
+        "title": "Pardot Reporting and Analytics"
+      },
+      {
+        "src": "Process Automation.png",
+        "title": "Process Automation"
+      },
+      {
+        "src": "Public Sector Solutions Accredited Professional.png",
+        "title": "Public Sector Solutions Accredited Professional"
+      },
+      {
+        "src": "Revenue Cloud Consultant.png",
+        "title": "Revenue Cloud Consultant"
+      },
+      {
+        "src": "Sales Cloud Einstein.png",
+        "title": "Sales Cloud Einstein"
+      },
+      {
+        "src": "Salesforce CDP Accredited Professional.png",
+        "title": "Salesforce CDP Accredited Professional"
+      },
+      {
+        "src": "Salesforce CMS.png",
+        "title": "Salesforce CMS"
+      },
+      {
+        "src": "Salesforce Maps.png",
+        "title": "Salesforce Maps"
+      },
+      {
+        "src": "Salesforce Mobile Professional.png",
+        "title": "Salesforce Mobile Professional"
+      },
+      {
+        "src": "Security & Privacy Accredited Professional.png",
+        "title": "Security & Privacy Accredited Professional"
+      },
+      {
+        "src": "Service Cloud Voice.png",
+        "title": "Service Cloud Voice"
+      },
+      {
+        "src": "B2B Commerce Developer.png",
+        "title": "B2B Commerce Developer"
+      },
+      {
+        "src": "B2B Commerce Administrator.png",
+        "title": "B2B Commerce Administrator"
+      },
+      {
+        "src": "Accredited.Sales.Professional.png",
+        "title": "Sales Professional"
+      },
+      {
+        "src": "Energy.Utilities.Cloud.Accredited.Professional.png",
+        "title": "Energy and Utilities Cloud Accredited Professional"
+      }
+    ]
+  },
+  {
+    "Name": "Claude",
+    "Title": "Claude",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/claude/",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "CCAO-F.png",
+        "title": "Claude Certified Associate \u2013 Foundations"
+      },
+      {
+        "src": "CCDV-F.png",
+        "title": "Claude Certified Developer \u2013 Foundations"
+      },
+      {
+        "src": "CCAR-F.png",
+        "title": "Claude Certified Architect \u2013 Foundations"
+      },
+      {
+        "src": "CCAR-P.png",
+        "title": "Claude Certified Architect \u2013 Professional"
+      },
+      {
+        "src": "CCDV-P.png",
+        "title": "Claude Certified Developer \u2013 Professional"
+      }
+    ]
+  },
+  {
+    "Name": "Superbadge",
+    "Title": "Superbadge",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/sb/",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "title": "User Experience Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-experience-sbu/923740afc25850c35ffbd44a85079d53_badge.png"
+      },
+      {
+        "title": "CRM Analytics and Einstein Discovery Insights Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_analytics_insights_specialist/7a0b9e88c80dcefcf127b7c1d7b70b64_badge.png"
+      },
+      {
+        "title": "Advanced Billing Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_advanced_billing_specialist/bae1ce22c6f376ff95d127250445d6d1_badge.png"
+      },
+      {
+        "title": "Lightning Implementation Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_lightning_specialist/376bacc0ed80519fcc49d55f69e7766d_badge.png"
+      },
+      {
+        "title": "Sales Accounts Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_accounts_sbu/835ff642a6bb834035c4d858e4f036a2_badge.png"
+      },
+      {
+        "title": "Billing Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_billing_specialist/1a3ffa36073dd9121fcaa063fb8d8c33_badge.png"
+      },
+      {
+        "title": "Sales Products and Quotes Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_prod_sbu/a75563fb29e21352f4f469163715c743_badge.png"
+      },
+      {
+        "title": "Sales Path and Interactions Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_path_int_sbu/4b20479d81937ea0380e3e4427b6992c_badge.png"
+      },
+      {
+        "title": "Sales Opportunities Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_opps_sbu/60a3c64cf157c4055e50505097b2ed86_badge.png"
+      },
+      {
+        "title": "Secure Application Lifecycle Management Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_secure_application_lifecycle_management_sbu/ee048ad4daa2d17584e4b9a5479e55d9_badge.png"
+      },
+      {
+        "title": "Case Handling Fundamentals Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-case-handling-fundamentals-sbu/f1bbbed4aa6e660855d939947da8a434_badge.png"
+      },
+      {
+        "title": "Salesforce Security Advocate Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_salesforce_security_advocate_sbu/3ecbce946ee40d353e732d7af3a7db28_badge.png"
+      },
+      {
+        "title": "Business Administration Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_business_specialist/c7717008150574ed92fa7f5ea8d9d213_badge.png"
+      },
+      {
+        "title": "Data Standardization Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_standardization_sbu/894fb0ca9c2114feb2821ef10a0197f3_badge.png"
+      },
+      {
+        "title": "Case Lifecycle Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-case-lifecycle-sbu/b53d3ab506bef5e9db9c2bdce2ba4401_badge.png"
+      },
+      {
+        "title": "Sales Cloud and Console Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_console__sbu/37c433159fb1441fa8ca2bc515482b5b_badge.png"
+      },
+      {
+        "title": "Financial Services Cloud Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-fsc-specialist/3633b64a5dea71ab1815baf6d5ad5d53_badge.png"
+      },
+      {
+        "title": "Channel Routing Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-channel-routing-sbu/8aec51f1c4eccf5f95b716a3a96d1d23_badge.png"
+      },
+      {
+        "title": "Service Cloud Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-service-cloud-admin-specialist/8bc48ae493f3f928e11aba3d8a200c93_badge.png"
+      },
+      {
+        "title": "External Services Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-external-services-sbu/c4173ce53bedc9771d80ee15d6efac9f_badge.png"
+      },
+      {
+        "title": "Lightning Experience Reports & Dashboards Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-lex-rd/e4f8cec0ddd1f90075424aa2c8b41d68_badge.png"
+      },
+      {
+        "title": "Health Cloud Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-health-cloud-specialist/22038779f71d4e762fc23b7a918ed9a2_badge.png"
+      },
+      {
+        "title": "Flow Error Handling  Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_error_handling_sbu/ff21f5bd056081954604219d8ed985f5_badge.png"
+      },
+      {
+        "title": "Agentforce for Service Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-agentforce-service-sbu/8b15afebd3bc004b830549d6becc8e46_badge.png"
+      },
+      {
+        "title": "Flow Interactions Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_interactions_sbu/020a8bd7157346730c69c18edd03011d_badge.png"
+      },
+      {
+        "title": "Advanced Apex Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_aap/dcfd3a2d114b5954ea59f2b2cd061121_badge.png"
+      },
+      {
+        "title": "Flow Debugging Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_debugging_sbu/b82cb3c0fed361b9cc3898fb221045fa_badge.png"
+      },
+      {
+        "title": "Formulas Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_formulas_sbu/d8b1a48dd87c3e43e309002c095b2319_badge.png"
+      },
+      {
+        "title": "Billing Specialist Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_billing_superset/abe70942932020ff8c0fdb46c48987d4_badge.png"
+      },
+      {
+        "title": "Security Advocacy Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_security_advocacy_specialist/84dc957af6860de8ce244ee22fa0f795_badge.png"
+      },
+      {
+        "title": "User Access Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_user_access_specialist/764f343f3d7f5329923ce1e6ba5ee9b2_badge.png"
+      },
+      {
+        "title": "Security Specialist Superbadge ",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_security_specialist/ab999b4cb57204de17f8fb0472ec65da_badge.png"
+      },
+      {
+        "title": "Screenless Flow Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screenless_flow_specialist/c0e13fac823bdb9feeb7a222ad1c7040_badge.png"
+      },
+      {
+        "title": "Admin Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_admin_superset/5304e3a71e4f3f6150cc794b2febc9b8_badge.png"
+      },
+      {
+        "title": "Security Operations Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-security-operations-superset/368dd1dc46ede781f6b4f284fffad05a_badge.png"
+      },
+      {
+        "title": "App Builder Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_appbuilder_superset/50bfe946c870742c75dcd4204d80774d_badge.png"
+      },
+      {
+        "title": "Lightning Analyst Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_lighting_analyst_superset/d14501df1d8e2d218c5a257627bf8443_badge.png"
+      },
+      {
+        "title": "Developer Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_developer_superset/513dd652e042afb679675ee70bc694e2_badge.png"
+      },
+      {
+        "title": "User Authentication Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-authentication/7766551ea8c3ebc1642e07ef7557b559_badge.png"
+      },
+      {
+        "title": "Security Governance Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_security_governance_specialist/85b4dcd7093df9427081f46fe3c10832_badge.png"
+      },
+      {
+        "title": "Data Integration Specialist Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-data-integration-superset/c71df6e96e91e56c9be3a9c75fcf1c84_badge.png"
+      },
+      {
+        "title": "Selling Specialist  Super Set",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_selling_specialist_superset/b60133122335d9bc7caab1eb193fd5d1_badge.png"
+      },
+      {
+        "title": "Data Model Optimization Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-data-model-optimization-specialist/f3e5ea06e219ebf64c7a76ba0b62af37_badge.png"
+      },
+      {
+        "title": "Flow Elements and Resources Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_elements_specialist/ff154ba1999d5cc42389466723fcf15e_badge.png"
+      },
+      {
+        "title": "Outbound Integration Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-outbound-integration-specialist/afacf39e80aed02fc3fc40a6ea96349a_badge.png"
+      },
+      {
+        "title": "Sales Customer Relationship Management Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_crm_specialist/6cf13c7fd78c42cb5ef9bbd293b1e3d6_badge.png"
+      },
+      {
+        "title": "Sales Opportunities Management Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_sales_opps_mgt_specialist/bb3975069ed770cb268097af039f2003_badge.png"
+      },
+      {
+        "title": "Flow Management Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_mgt_specialist/3bb0c897f2d983faaa92756617c8df35_badge.png"
+      },
+      {
+        "title": "Flow Data Collections Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_collections_specialist/f8b996fa89a6075a49405831c4d58638_badge.png"
+      },
+      {
+        "title": "Screen Flow Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screen_flow_specialist/4db533d414f4552b39e57c03eb072663_badge.png"
+      },
+      {
+        "title": "Data Security Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_security_specialist/dbce306b6f92648a68879c291821fe69_badge.png"
+      },
+      {
+        "title": "Salesforce Inbound Integration Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-inbound-integration-specialist/fb12efdbec25d854a17916dcd1fcc657_badge.png"
+      },
+      {
+        "title": "Approval Process Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_ap_specialist/0a100d22c51699a5f2c5f484aec94437_badge.png"
+      },
+      {
+        "title": "Case Management Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-case-management-specialist/6f06734854b33d4eca578bf9f1f165c2_badge.png"
+      },
+      {
+        "title": "Data Quality Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_quality_specialist/10180faaa3a488d37ec0ee5f68d6342d_badge.png"
+      },
+      {
+        "title": "Process Automation Specialist Superbadge",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_process_automation_specialist/1a4f98bfa22508c396048433496def55_badge.png"
+      },
+      {
+        "title": "Prompt Builder Templates Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_prompt_builder_templates_sbu/32581be298e7d845c165a8831e821afc_badge.png"
+      },
+      {
+        "title": "Approval Process Management Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_ap_management_sbu/ea60717089dafd755b0ee249ff7664e0_badge.png"
+      },
+      {
+        "title": "Data Validation Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_validation_sbu/0c50801afe9c836625df4405c229b526_badge.png"
+      },
+      {
+        "title": "Authentication Governance Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_governing_authentication_sbu/c098eb671a4d4b9c8a568f9ef70e500a_badge.png"
+      },
+      {
+        "title": "Approval Process Troubleshooting  Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_ap_troubleshooting_sbu/fe9a613452fcbfa3f6216517ba955842_badge.png"
+      },
+      {
+        "title": "Data Protection Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_protection_sbu/fa32f85590ba8b78ccc9b7653c29dcc4_badge.png"
+      },
+      {
+        "title": "Access Governance Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_governing_access_sbu/476d05ca5f8e4373526963bf410cc2e0_badge.png"
+      },
+      {
+        "title": "Data Categorization and Access Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_data_categorization_sbu/a52e9b6f547df98587768364de2083d9_badge.png"
+      },
+      {
+        "title": "Flow Data Collections Optimization Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_collections_optimization_sbu/554ba2a5f2da8276d937307870c9145a_badge.png"
+      },
+      {
+        "title": "Flow Collections and Loops Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_collections_loops_sbu/3afd9341ef014ad090e13d1e9c470837_badge.png"
+      },
+      {
+        "title": "User Access Fundamentals Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_object_access_sbu/0a45484a33c924c1eb1898c662711095_badge.png"
+      },
+      {
+        "title": "Extended User Access and Restriction Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_record_field_access_sbu/8f34634f5670878b0d5202b567a56254_badge.png"
+      },
+      {
+        "title": "Record-Triggered Flow Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_record_triggered_flows_sbu/3a82d839acd6d2ddc08ac9420bc3d340_badge.png"
+      },
+      {
+        "title": "Security and Performance Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-security-performance-sbu/a55c9be6f65c98a062b0137f9d506391_badge.png"
+      },
+      {
+        "title": "Screen Flow Distribution Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screen_distribution_sbu/22d6654c9dbd5715344a4466a2a2b116_badge.png"
+      },
+      {
+        "title": "User Access Troubleshooting Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_user_access_troubleshooting_sbu/ed30526efa8c255e0dacbabb1d9f1332_badge.png"
+      },
+      {
+        "title": "Screen Flow Fundamentals Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_screen_flows_sbu/06e80d331cf1d25d596094afa738f712_badge.png"
+      },
+      {
+        "title": "Multi-Factor Authentication and Single Sign-On Settings Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-mfa-sso-settings/c5eb75d494691d2e8707cebef9a70ed5_badge.png"
+      },
+      {
+        "title": "Object Relationships Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-object-relationships-sbu/21ab49e84127030e1436cf8c0ef8629c_badge.png"
+      },
+      {
+        "title": "Scheduled Flow and Subflow Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_scheduled_and_subflows_sbu/7ea7e2b796a337b0ba2583d2f2adfd44_badge.png"
+      },
+      {
+        "title": "User Authentication Settings Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-authentication-settings/da69b7644d137bd8cf5239499bd80d26_badge.png"
+      },
+      {
+        "title": "User Authentication Troubleshooting Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-user-authentication-troubleshooting/676ffc028b808f5bb4770c59f7f32817_badge.png"
+      },
+      {
+        "title": "Apex Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_apex/2d3426c48dc056fd5c083ecb5cb66a56_badge.png"
+      },
+      {
+        "title": "Flow Fundamentals Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_basics_sbu/f85d88740c4ba2c2bf88cbbfd2e7e3e8_badge.png"
+      },
+      {
+        "title": "Lightning Web Components Specialist",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_lwc_specialist/0b422a78e019b08aa699dc76b48cc7e8_badge.png"
+      },
+      {
+        "title": "Flow Administration  Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_administration_sbu/f431bdfa4a597ad43269fe4f2e61dad1_badge.png"
+      },
+      {
+        "title": "Flow Optimization  Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_flow_optimization_sbu/2e33ad8ae666c7065e786b116fbec7e7_badge.png"
+      },
+      {
+        "title": "Platform API Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-standard-api-sbu/e4cf2771609b591ceae304d74c71eb9b_badge.png"
+      },
+      {
+        "title": "Data Stream Fundamentals Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-data-stream-fundamentals-sbu/5cfe65afcba56a4ff85a39f59e659807_badge.png"
+      },
+      {
+        "title": "Platform Events Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-events-sbu/8abf06d3f9e2dde56929c511005ff26e_badge.png"
+      },
+      {
+        "title": "Apex Web Services Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-custom-api-sbu/4ffd7ac67434f88baf72b3a7f2ca0d31_badge.png"
+      },
+      {
+        "title": "Apex Callouts Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge-apex-callouts-sbu/1a248bbf76619ece720795646fe6a0af_badge.png"
+      },
+      {
+        "title": "Named Credentials Superbadge Unit",
+        "src": "https://res.cloudinary.com/hy4kyit2a/f_auto/learn/superbadges/superbadge_named_credentials_sbu/36085e766d05f1290a7b4ba091bb8fa5_badge.png"
+      }
+    ]
+  },
+  {
+    "Name": "AWS",
+    "Title": "AWS",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/aws/",
+    "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "Cloud.Practitioner.png",
+        "title": "AWS Certified Cloud Practitioner"
+      },
+      {
+        "src": "Solutions.Architect.Associate.png",
+        "title": "AWS Certified Solutions Architect - Associate"
+      },
+      {
+        "src": "Developer.Associate.png",
+        "title": "AWS Certified Developer - Associate"
+      },
+      {
+        "src": "Sysops.Administrator.Associate.png",
+        "title": "AWS Certified Sysops Administrator - Associate"
+      },
+      {
+        "src": "Solutions.Architect.Professional.png",
+        "title": "AWS Certified Solutions Architect - Profressional"
+      },
+      {
+        "src": "DevOps.png",
+        "title": "AWS Certified Dev Ops Engineer - Profressional"
+      },
+      {
+        "src": "Advanced.Networking.Specialty.png",
+        "title": "AWS Certified Advanced Networking Specialty - Speciality"
+      },
+      {
+        "src": "data.analytics.specialty.png",
+        "title": "AWS Certified Data Analytics - Speciality"
+      },
+      {
+        "src": "Security.Specialty.png",
+        "title": "AWS Certified Security - Speciality"
+      },
+      {
+        "src": "Machine.Learning.Specialty.png",
+        "title": "AWS Certified Machine Learning - Speciality"
+      },
+      {
+        "src": "database.specialty.png",
+        "title": "AWS Certified Database - Speciality"
+      }
+    ]
+  },
+  {
+    "Name": "Copado",
+    "Title": "Copado",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/copado/",
+    "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "DevOps Architect Cert Badge.png",
+        "title": "DevOps Architect"
+      },
+      {
+        "src": "Fundamentals I Source Format Pipeline.png",
+        "title": "Fundamentals I Source Format Pipeline"
+      },
+      {
+        "src": "FII MP.png",
+        "title": "Fundamentals II Source Format Pipeline"
+      },
+      {
+        "src": "Fundamentals I Metadata Pipeline.png",
+        "title": "Fundamentals I Metadata Pipeline"
+      },
+      {
+        "src": "FII SFP.png",
+        "title": "Fundamentals II Metadata Pipeline"
+      },
+      {
+        "src": "c1.png",
+        "title": "Consultant"
+      },
+      {
+        "src": "CRT-Certified-Badge.png",
+        "title": "Robotic Testing"
+      },
+      {
+        "src": "Essentials+01.png",
+        "title": "Essentials+"
+      },
+      {
+        "src": "Extension Builder.png",
+        "title": "Extension Builder"
+      },
+      {
+        "src": "CRT Maintenance.png",
+        "title": "Robotic Testing Maintenance"
+      },
+      {
+        "src": "copado-maintenance.png",
+        "title": "Maintenance"
+      },
+      {
+        "src": "Copado.AI.png",
+        "title": "Copado AI"
+      },
+      {
+        "src": "Copado.Certified.Data.360.png",
+        "title": "Copado Certified Data 360"
+      },
+      {
+        "src": "Copado.Certified.Agentia.Advanced.png",
+        "title": "Copado Certified Agentia Advanced"
+      }
+    ]
+  },
+  {
+    "Name": "Jira",
+    "Title": "Jira",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/Jira/",
+    "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "Confluence Space Administration.png",
+        "title": "Confluence Space Administration"
+      },
+      {
+        "src": "Managing Jira Projects for Data Center.png",
+        "title": "Managing Jira Projects for Data Center"
+      },
+      {
+        "src": "Managing Jira Projects for Cloud.png",
+        "title": "Managing Jira Projects for Cloud"
+      },
+      {
+        "src": "Jira Service Project Manager.png",
+        "title": "Jira Service Project Manager"
+      },
+      {
+        "src": "Jira Administrator for Data Center.png",
+        "title": "Jira Administrator for Data Center"
+      },
+      {
+        "src": "Expert.png",
+        "title": "Expert"
+      }
+    ]
+  },
+  {
+    "Name": "Tableau",
+    "Title": "Tableau",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/tableau/",
+    "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "Tableau Desktop Specialist.png",
+        "title": "Tableau Certified Desktop Specialist"
+      },
+      {
+        "src": "Tableau Certified Data Analyst.png",
+        "title": "Tableau Certified Data Analyst"
+      },
+      {
+        "src": "Tableau Server Certified Associate.png",
+        "title": "Tableau Server Certified Associate"
+      },
+      {
+        "src": "Tableau Certified Consultant.png",
+        "title": "Tableau Certified Consultant"
+      },
+      {
+        "src": "Tableau Certified Architect.png",
+        "title": "Tableau Certified Architect"
+      }
+    ]
+  },
+  {
+    "Name": "Slack",
+    "Title": "Slack",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/slack/",
+    "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "s0.png",
+        "title": "Slack Certified Admin"
+      },
+      {
+        "src": "s1.png",
+        "title": "Slack Certified Developer"
+      },
+      {
+        "src": "s2.png",
+        "title": "Slack Certified Consultant"
+      },
+      {
+        "src": "App Governance.png",
+        "title": "App Governance"
+      },
+      {
+        "src": "Block Kit.png",
+        "title": "Block Kit"
+      },
+      {
+        "src": "Bolt.png",
+        "title": "Bolt"
+      },
+      {
+        "src": "Channel Management.png",
+        "title": "Channel Management"
+      },
+      {
+        "src": "Data Protection.png",
+        "title": "Data Protection"
+      },
+      {
+        "src": "Digital HQ.png",
+        "title": "Digital HQ"
+      },
+      {
+        "src": "Etiquette & Productivity.png",
+        "title": "Etiquette & Productivity"
+      },
+      {
+        "src": "Identity & Access Management.png",
+        "title": "Identity & Access Management"
+      },
+      {
+        "src": "Project Management.png",
+        "title": "Project Management"
+      },
+      {
+        "src": "Roles & Permissions Management.png",
+        "title": "Roles & Permissions Management"
+      },
+      {
+        "src": "Slack Analytics.png",
+        "title": "Slack Analytics"
+      },
+      {
+        "src": "Slack Basics.png",
+        "title": "Slack Basics"
+      },
+      {
+        "src": "Slack Connect.png",
+        "title": "Slack Connect"
+      },
+      {
+        "src": "Slack Platform.png",
+        "title": "Slack Platform"
+      },
+      {
+        "src": "Workflow Builder.png",
+        "title": "Workflow Builder"
+      }
+    ]
+  },
+  {
+    "Name": "Google Cloud",
+    "Title": "Google Cloud",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/gc/",
+    "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "hybrid.multi.cloud.png",
+        "title": "Google Hybrid Multi Cloud"
+      },
+      {
+        "src": "cloud.digital.leader.png",
+        "title": "Google Digital Leader"
+      },
+      {
+        "src": "cloud.eng.png",
+        "title": "Google Cloud Engineer"
+      },
+      {
+        "src": "data.eng.png",
+        "title": "Google Data Engineer"
+      },
+      {
+        "src": "cloud.architect.png",
+        "title": "Google Cloud Architect"
+      },
+      {
+        "src": "cloud.dev.png",
+        "title": "Google Cloud Developer"
+      },
+      {
+        "src": "cloud.netword.eng.png",
+        "title": "Google Cloud Network Engineer"
+      },
+      {
+        "src": "security.engineer.png",
+        "title": "Google Cloud Security Engineer"
+      },
+      {
+        "src": "collaboration.eng.png",
+        "title": "Google Cloud Collaboration Engineer"
+      },
+      {
+        "src": "cloud.devops.eng.png",
+        "title": "Google Cloud DevOps Engineer"
+      },
+      {
+        "src": "machine.learning.eng.png",
+        "title": "Google Cloud Machine Learning Engineer"
+      }
+    ]
+  },
+  {
+    "Name": "Azure",
+    "Title": "Azure",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/azure/",
+    "css": "slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "mcsd-badge.png",
+        "title": "Azure MCSD"
+      },
+      {
+        "src": "microsoft-certified-associate-badge.png",
+        "title": "Azure Associate Certified "
+      },
+      {
+        "src": "microsoft-certified-expert-badge.png",
+        "title": "Azure Expert Certified "
+      },
+      {
+        "src": "microsoft-certified-fundamentals-badge.png",
+        "title": "Azure Fundamentals Certified"
+      },
+      {
+        "src": "microsoft-certified-specialty-badge.png",
+        "title": "Azure Speciality Certified"
+      }
+    ]
+  },
+  {
+    "Name": "nCino",
+    "Title": "nCino",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/ncino/",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "201 Commercial Banking Functional.png",
+        "title": "201 Commercial Banking Functional"
+      },
+      {
+        "src": "301 Commercial Banking Configuration.png",
+        "title": "301 Commercial Banking Configuration"
+      },
+      {
+        "src": "nCino Business Value.png",
+        "title": "nCino Business Value"
+      },
+      {
+        "src": "201 Retail Banking Functional.png",
+        "title": "201 Retail Banking Functional"
+      },
+      {
+        "src": "201 Customer Engagement Functional.png",
+        "title": "201 Customer Engagement Functional"
+      },
+      {
+        "src": "201 Treasury Management Functional.png",
+        "title": "201 Treasury Management Functional"
+      },
+      {
+        "src": "301 Retail Banking Configuration.png",
+        "title": "301 Retail Banking Configuration"
+      },
+      {
+        "src": "301 Customer Engagement Configuration.png",
+        "title": "301 Customer Engagement Configuration"
+      },
+      {
+        "src": "nCino Community Champion.png",
+        "title": "nCino Community Champion"
+      }
+    ]
+  },
+  {
+    "Name": "Scrum Alliance",
+    "Title": "Scrum Alliance",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/scrumalliance/",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "SA_badge_cal_e.png",
+        "title": "Agile Leadership Essentials"
+      },
+      {
+        "src": "SA_badge_cal_t.webp",
+        "title": "Agile Leadership for Teams"
+      },
+      {
+        "src": "SA_badge_cal_o.png",
+        "title": "Agile Leadership for Organizations"
+      },
+      {
+        "src": "SA_badge_cal_II.png",
+        "title": "Agile Leadership II"
+      },
+      {
+        "src": "SA_badge_csm.webp",
+        "title": "ScrumMaster"
+      },
+      {
+        "src": "SA_badge_a_csm.webp",
+        "title": "Advanced Certified ScrumMaster"
+      },
+      {
+        "src": "SA_badge_csp_sm.webp",
+        "title": "Scrum Professional"
+      },
+      {
+        "src": "SA_badge_cspo.webp",
+        "title": "Scrum Product Owner"
+      },
+      {
+        "src": "SA_badge_a_cspo.png",
+        "title": "Advanced Certified Scrum Product Owner"
+      },
+      {
+        "src": "SA_badge_csp_po.webp",
+        "title": "Scrum Professional Product Owner"
+      },
+      {
+        "src": "SA_badge_csd.webp",
+        "title": "Scrum Developer"
+      },
+      {
+        "src": "SA_badge_a_csd.webp",
+        "title": "Advanced Certified Scrum Developer"
+      },
+      {
+        "src": "SA_badge_csp_d.webp",
+        "title": "Scrum Professional for Developers"
+      },
+      {
+        "src": "SA_badge_ctc.webp",
+        "title": "Certified Team Coach"
+      },
+      {
+        "src": "SA_badge_cec.webp",
+        "title": "Certified Enterprise Coach"
+      },
+      {
+        "src": "SA_badge_cst.png",
+        "title": "Certified Scrum Trainer"
+      },
+      {
+        "src": "SA_badge_acs_cf.webp",
+        "title": "Agile Coaching Skills - Certified Facilitator"
+      }
+    ]
+  },
+  {
+    "Name": "Others",
+    "Title": "Others",
+    "path": "https://abhimanyud3dx.github.io/superqbit-static-resources/resources/images/cert/other/",
+    "css": "certImg slds-col slds-size_1-of-2 slds-medium-size_4-of-12 slds-large-size_2-of-12 slds-p-around_small",
+    "certs": [
+      {
+        "src": "sfLogo.png",
+        "title": "Salesforce Logo"
+      },
+      {
+        "src": "formassembly-certified-badge.png",
+        "title": "Form Assembly"
+      },
+      {
+        "src": "Gearset.Sandbox.Seeding.Compliance.png",
+        "title": "Gearset Sandbox Seeding and Compliance"
+      },
+      {
+        "src": "Gearset.Automation.png",
+        "title": "Gearset Automation"
+      },
+      {
+        "src": "Gearset.CPQ.png",
+        "title": "Gearset for CPQ"
+      },
+      {
+        "src": "Gearset.for.Backup.png",
+        "title": "Gearset for Backup"
+      },
+      {
+        "src": "Gearset.Fundamentals.png",
+        "title": "Gearset Fundamentals"
+      },
+      {
+        "src": "UiPath Academic Alliance Visionary Educator.png",
+        "title": "UiPath Academic Alliance Visionary Educator"
+      },
+      {
+        "src": "UiPath Certified Professional Advanced RPA Developer (UiARD).png",
+        "title": "UiPath Certified Professional Advanced RPA Developer (UiARD)"
+      },
+      {
+        "src": "UiPath Certified Professional Associate RPA Developer (UiRPA).png",
+        "title": "UiPath Certified Professional Associate RPA Developer (UiRPA)"
+      },
+      {
+        "src": "UiPath Community Most Valuable Professional (MVP).png",
+        "title": "UiPath Community Most Valuable Professional (MVP)"
+      },
+      {
+        "src": "UiPath Digital Credential Program.png",
+        "title": "UiPath Digital Credential Program"
+      },
+      {
+        "src": "pmp-badge.png",
+        "title": "Project Management Professional"
+      },
+      {
+        "src": "capm-badge.png",
+        "title": "Certified Associate in Project Management"
+      },
+      {
+        "src": "pmi-pba-badge.png",
+        "title": "PMI Professional in Business Analysis"
+      },
+      {
+        "src": "pgmp-badge.png",
+        "title": "Program Management Professional"
+      },
+      {
+        "src": "pfmp-badge.png",
+        "title": "Portfolio Management Professional"
+      },
+      {
+        "src": "pmi-rmp-badge.png",
+        "title": "PMI Risk Management Professional"
+      },
+      {
+        "src": "pmi-sp-badge.png",
+        "title": "PMI Scheduling Professional"
+      },
+      {
+        "src": "project_management_ready_badge.png",
+        "title": "PMI Project Management Ready"
+      },
+      {
+        "src": "PMI-CP-Badge.png",
+        "title": "Construction Professional in Built Environment Projects"
+      },
+      {
+        "src": "Professional Scrum Master I.png",
+        "title": "Professional Scrum Master I"
+      },
+      {
+        "src": "Professional Scrum Master II.png",
+        "title": "Professional Scrum Master II"
+      },
+      {
+        "src": "Professional Scrum Master III.png",
+        "title": "Professional Scrum Master III"
+      },
+      {
+        "src": "Professional Scrum Product Owner I.png",
+        "title": "Professional Scrum Product Owner I"
+      },
+      {
+        "src": "Professional Scrum Product Owner II.png",
+        "title": "Professional Scrum Product Owner II"
+      },
+      {
+        "src": "Professional Scrum Product Owner III.png",
+        "title": "Professional Scrum Product Owner III"
+      },
+      {
+        "src": "Professional Scrum Developer.png",
+        "title": "Professional Scrum Developer"
+      },
+      {
+        "src": "Professional Agile Leadership.png",
+        "title": "Professional Agile Leadership"
+      },
+      {
+        "src": "Professional Agile Leadership - Evidence-Based Management.png",
+        "title": "Professional Agile Leadership - Evidence-Based Management"
+      },
+      {
+        "src": "Scaled Professional Scrum.png",
+        "title": "Scaled Professional Scrum"
+      },
+      {
+        "src": "Professional Scrum Facilitation Skills.png",
+        "title": "Professional Scrum Facilitation Skills"
+      },
+      {
+        "src": "Professional Scrum with Kanban.png",
+        "title": "Professional Scrum with Kanban"
+      },
+      {
+        "src": "Professional Scrum with User Experience.png",
+        "title": "Professional Scrum with User Experience"
+      },
+      {
+        "src": "SAFe Agilist Certification.png",
+        "title": "SAFe Agilist"
+      },
+      {
+        "src": "SAFe Practice Consultant Certification.png",
+        "title": "SAFe Practice Consultant"
+      },
+      {
+        "src": "SAFe Practice Consultant Trainer Certification.png",
+        "title": "SAFe Practice Consultant Trainer"
+      },
+      {
+        "src": "SAFe Practitioner Certification.png",
+        "title": "SAFe Practitioner"
+      },
+      {
+        "src": "SAFe Release Train Engineer Certification.png",
+        "title": "SAFe Release Train Engineer"
+      },
+      {
+        "src": "SAFe Scrum Master Certification.png",
+        "title": "SAFe Scrum Master"
+      },
+      {
+        "src": "SAFe Advanced Scrum Master Certification.png",
+        "title": "SAFe Advanced Scrum Master"
+      },
+      {
+        "src": "SAFe DevOps Practitioner Certification.png",
+        "title": "SAFe DevOps Practitioner"
+      },
+      {
+        "src": "Agile Product Manager Certification.png",
+        "title": "Agile Product Manager"
+      },
+      {
+        "src": "Lean Portfolio Manager Certification.png",
+        "title": "Lean Portfolio Manager"
+      },
+      {
+        "src": "Product Owner Product Manager Certification.png",
+        "title": "Product Owner / Product Manager"
+      },
+      {
+        "src": "SAFe Architect Certification.png",
+        "title": "SAFe Architect"
+      },
+      {
+        "src": "Agile Software Engineer Certification.png",
+        "title": "Agile Software Engineer"
+      },
+      {
+        "src": "SAFe Government Practitioner Certification.png",
+        "title": "SAFe Government Practitioner"
+      }
+    ]
+  }
 ]
